@@ -8,7 +8,7 @@
 
 Creating anime fight edits, fan-made crossover battles and short-form anime videos.
 
-> ☠️ *I live for me, not for the fu*king society*
+> ☠️ *I live for me, not for the fu\*king society*
 
 </div>
 
